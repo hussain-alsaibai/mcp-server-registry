@@ -134,6 +134,15 @@ JS-heavy page scraping, sitemap extraction.
 npx firecrawl-mcp --api-key <key>
 ```
 
+#### `desearch-mcp-server`
+Search the web and extract content from public pages. Local setup requires a Desearch API key. See the [project README](https://github.com/Desearch-ai/mcp-desearch/blob/97ede612d5ee906e5810e8bca291edd4d5f15463/README.md#L9-L13) for local and hosted connection instructions.
+
+```bash
+npx -y desearch-mcp-server@latest
+```
+
+**Tools:** `web-search`, `fetch`, `extract`.
+
 ---
 
 ### 💬 Messaging
@@ -437,7 +446,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 28 |
+| Servers in this registry | 29 |
 | Categories covered | 9 |
 
 ---
