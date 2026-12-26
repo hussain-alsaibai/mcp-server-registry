@@ -191,6 +191,22 @@ npx @modelcontextprotocol/server-google-drive --credentials <oauth-json>
 #### `mcp-docs-server`
 Index and search documentation sites.
 
+
+#### `healthvietnam-mcp`
+Zero-auth read-only health reference and clinical calculator server (`https://healthvietnam.com/mcp`, Streamable HTTP; 60 stateless calculators, 52 interactive quiz methodologies, 134,700+ Vietnam medical & BHYT facilities, Zero-PHI).
+
+```json
+{
+  "mcpServers": {
+    "healthvietnam": {
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `search_medical_guides`, `get_medical_knowledge_graph`, `search_medical_hubs`, `list_health_topics`, `recommend_clinical_tools`, `calculate_health_metric` (plus 6 more read-only tools).
+
 ---
 
 ### ☁️ Infrastructure
