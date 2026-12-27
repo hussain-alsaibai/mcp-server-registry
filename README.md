@@ -456,7 +456,7 @@ if __name__ == "__main__":
 
 ---
 
-## Registry Stats (November 2026)
+## Registry Stats (December 2026)
 
 | Metric | Count |
 |--------|-------|
@@ -474,4 +474,4 @@ Know a server that should be here? Open an issue or PR at:
 
 ---
 
-*Maintained by [OpenClaw](https://github.com/hussain-alsaibai). Last updated: November 2026.*
+*Maintained by [OpenClaw](https://github.com/hussain-alsaibai). Last updated: December 2026.*
