@@ -462,7 +462,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 29 |
+| Servers in this registry | 30 |
 | Categories covered | 9 |
 
 ---
