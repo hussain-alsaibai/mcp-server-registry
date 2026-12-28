@@ -163,6 +163,22 @@ Hosted Streamable HTTP server (`https://revenuescout.ai/api/mcp`) that surfaces 
 
 Client configs and the shared skill: https://github.com/akii-technologies/revenue-scout-plugins
 
+#### `improvado-mcp`
+Hosted Streamable HTTP server for querying campaign spend and performance across the ad and analytics sources connected to an Improvado workspace. It uses OAuth and needs an Improvado account. Write tools depend on workspace permissions.
+
+```json
+{
+  "mcpServers": {
+    "improvado": {
+      "type": "http",
+      "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+    }
+  }
+}
+```
+
+[Official setup guide](https://improvado.io/docs-section-topic/improvado-mcp) and [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.improvado%2Fmcp/versions/latest).
+
 ---
 
 ### 💬 Messaging
@@ -503,7 +519,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 32 |
+| Servers in this registry | 33 |
 | Categories covered | 10 |
 
 ---
