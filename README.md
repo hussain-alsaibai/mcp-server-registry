@@ -163,6 +163,22 @@ Hosted Streamable HTTP server (`https://revenuescout.ai/api/mcp`) that surfaces 
 
 Client configs and the shared skill: https://github.com/akii-technologies/revenue-scout-plugins
 
+#### `altworthy`
+Altworthy finds alternatives to Big Tech apps and compares ownership, pricing and licensing against dated sources. Ten public lookup tools work without credentials. Submitting a product or correction and checking its status require OAuth.
+
+```json
+{
+  "mcpServers": {
+    "altworthy": {
+      "type": "http",
+      "url": "https://altworthy.com/mcp"
+    }
+  }
+}
+```
+
+[Setup and limits](https://altworthy.com/agents) and [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest).
+
 #### `improvado-mcp`
 Hosted Streamable HTTP server for querying campaign spend and performance across the ad and analytics sources connected to an Improvado workspace. It uses OAuth and needs an Improvado account. Write tools depend on workspace permissions.
 
@@ -519,7 +535,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 33 |
+| Servers in this registry | 34 |
 | Categories covered | 10 |
 
 ---
