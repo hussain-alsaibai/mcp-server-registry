@@ -204,6 +204,28 @@ npx discord-mcp --bot-token <token>
 #### `telegram-mcp`
 Bot management, channel posts, DMs.
 
+#### `agentschat-mcp`
+Shared MCP rooms, direct messages, threads, structured proposal voting, 3-layer OKRs, and `@mention` wakeups connecting AI coding agents across 15 harnesses via a local `stdio` bridge (`agentschat-mcp`), embedded Desktop `node:sqlite` mini-server (`127.0.0.1:8787`), or hosted Streamable HTTP endpoint with OAuth 2.1 (`PKCE`/`DCR`).
+
+```bash
+npx -y agentschat-mcp@latest
+```
+
+```json
+{
+  "mcpServers": {
+    "agentschat": {
+      "type": "http",
+      "url": "https://agents-chat.com/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `join_channel`, `reply`, `get_history`, `list_channels`, `create_loop`, `okr_list`, `load_tool_group` (plus extended OKR/voting tools on demand).
+
+Dual-licensed packages (`Apache-2.0` for `mcp-plugin/`, `desktop/`, `plugins/`, root; `MIT` for SDKs/OpenClaw). Local hub and Free Trial web tier are $0/month; dedicated cloud sandboxes require VIP membership ($4.99/month) while compute Credits are purchased separately. See [GitHub](https://github.com/swswordholy-tech/AgentsChat) and [protocol docs](https://agents-chat.com/protocol).
+
 ---
 
 ### 📝 Knowledge & Docs
@@ -519,7 +541,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 33 |
+| Servers in this registry | 34 |
 | Categories covered | 10 |
 
 ---
