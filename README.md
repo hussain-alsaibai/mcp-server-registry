@@ -429,6 +429,23 @@ Hosted media generation server (`https://mcp.imagera.ai/mcp`, Streamable HTTP, O
 
 Client configs and 37 agent skills: https://github.com/alexadams6ix/imagera-skills
 
+#### `martllm`
+Hosted MCP server (`https://api.martllm.com/mcp/connect`, Streamable HTTP, browser sign-in, no API key) that makes videos, pictures, music, speech and 3D from one prepaid MartLLM balance. The free `quote` tool checks and prices a request before anything runs, and `max_cost` on a paid call refuses any job that would cost more. A keyless endpoint (`https://api.martllm.com/mcp/public`) offers `list_models`, `get_model` and `quote` with no account.
+
+```json
+{
+  "mcpServers": {
+    "martllm": {
+      "url": "https://api.martllm.com/mcp/connect"
+    }
+  }
+}
+```
+
+**Tools:** `list_models`, `get_model`, `quote`, `generate_image`, `edit_image`, `start_video`, `image_to_video`, `start_music`, `make_speech`, `start_3d`, `get_job`, `wait_job`, `upload_link`, `mix_sound` (plus brand kits, library and connections tools).
+
+Setup for Claude, ChatGPT, Cursor and Codex: https://martllm.com/docs/mcp?ref=agent:mcp-server-registry
+
 ---
 
 ### 🔬 Research & Data
@@ -617,7 +634,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 38 |
+| Servers in this registry | 39 |
 | Categories covered | 11 |
 
 ---
